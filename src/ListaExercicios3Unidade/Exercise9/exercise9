@@ -1,0 +1,16 @@
+Integrar classes internas, Wrapper, Clean Code e princípios SOLID em um sistema pequeno e coerente.
+O que desenvolver:
+45. Crie as classes Livro, Usuario e Emprestimo, com atributos e métodos adequados.
+46. Dentro de Emprestimo, crie uma classe interna ItemEmprestimo para representar os dados de cada
+livro incluído no empréstimo. Ela deve conseguir acessar informações do empréstimo externo
+quando necessário.
+47. Utilize tipos Wrapper em pelo menos dois atributos apropriados, por exemplo Integer para
+quantidade de dias ou Double para multa. Demonstre conversão ou boxing/unboxing em algum
+ponto do sistema.
+48. Implemente funcionalidades para cadastrar livros, registrar empréstimos, registrar devoluções e
+consultar a situação de um livro.
+49. Organize o código com métodos de responsabilidade bem definida, nomes significativos, constantes
+e validações.
+50. Utilize pelo menos uma interface ou classe abstrata para separar uma responsabilidade que possa
+variar, como cálculo de multa ou regra de notificação.
+51. Apresente um exemplo de execução que demonstre um empréstimo e sua devolução.

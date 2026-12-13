@@ -1,0 +1,17 @@
+Sistema de funcionários e cálculo de remuneração
+Praticar a separação de responsabilidades e o uso de abstrações, evitando hierarquias ou interfaces
+inadequadas, com base no S.O.L.I.D.
+O que desenvolver:
+39. Modele um sistema com diferentes tipos de funcionários: FuncionarioHorista e
+FuncionarioAssalariado.
+40. Crie uma abstração comum para os funcionários e defina operações coerentes com o que todos os
+tipos realmente podem fazer.
+41. Implemente o cálculo da remuneração de cada tipo de funcionário de acordo com sua regra.
+42. Evite colocar em uma única classe condicionais extensas para identificar o tipo de funcionário.
+43. Crie uma classe responsável por emitir um resumo de pagamento, utilizando a abstração em vez de
+depender das classes concretas.
+44. Explique como sua solução aplica SRP, OCP, LSP e DIP. Caso algum princípio não se aplique
+diretamente, justifique.
+Desafio adicional:
+Acrescente um terceiro tipo de funcionário, por exemplo comissionado, procurando evitar alterações
+desnecessárias nas classes existentes.

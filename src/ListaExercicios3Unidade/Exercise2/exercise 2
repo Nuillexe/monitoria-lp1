@@ -1,0 +1,16 @@
+/*
+Exercício 2 - Configurações de uma aplicação
+Praticar a diferença entre classe interna não estática e classe interna estática.
+O que desenvolver:
+6. Crie a classe Aplicacao com os atributos nomeAplicacao e versao.
+7. Dentro dela, crie uma classe interna estática chamada ConfiguracaoPadrao, com constantes para o
+tema padrão e o idioma padrão.
+8. Crie também uma classe interna não estática chamada Sessao, com o atributo usuario e um método
+exibirResumo() que mostre o usuário e o nome da aplicação.
+9. No programa principal, acesse os dados de ConfiguracaoPadrao sem criar um objeto Aplicacao.
+10. Crie um objeto Aplicacao e, a partir dele, crie um objeto Sessao. Exiba o resumo da sessão.
+11. Registre, em comentários ou em um pequeno texto, a diferença observada na instanciação das
+duas classes internas.
+Desafio adicional:
+Acrescente à classe ConfiguracaoPadrao um método que exiba todas as configurações disponíveis.
+*/
